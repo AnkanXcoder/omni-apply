@@ -10,6 +10,7 @@ const FILTERS = [
   { id: 'NEEDS_REVIEW', label: 'Needs review' },
   { id: 'FAILED', label: 'Failed' },
   { id: 'DISCOVERED', label: 'Found' },
+  { id: 'TAILORED', label: 'Tailored' },
 ];
 
 export default function Dashboard({ onReview, onHistory, onOpenApprovals }) {
